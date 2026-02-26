@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3123300227513455" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Science Experiments – ScienceNova</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+.page-header { background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(168,85,247,.1) 0%, transparent 70%); }
+.topic-accent { color: var(--purple); }
+.label-purple { color: var(--purple) !important; }
+.exp-card {
+  background: var(--surface);
+  border-radius: 1em;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: all .3s;
+  margin-bottom: 1.5rem;
+}
+.exp-card:hover { border-color: rgba(168,85,247,.4); transform: translateY(-2px); box-shadow: 0 16px 40px rgba(0,0,0,.3); }
+.exp-header {
+  padding: 1.5rem 2rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.exp-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: rgba(168,85,247,.12);
+  border-radius: .75em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.exp-meta { flex: 1; }
+.exp-meta h3 { font-size: 1.2rem; margin-bottom: .3rem; }
+.exp-tags { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .5rem; }
+.exp-tag {
+  font-size: .7rem;
+  padding: .25em .65em;
+  border-radius: 2em;
+  background: rgba(168,85,247,.1);
+  color: var(--purple);
+  border: 1px solid rgba(168,85,247,.2);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.exp-tag.easy { background: rgba(78,203,113,.1); color: var(--green); border-color: rgba(78,203,113,.2); }
+.exp-tag.medium { background: rgba(255,140,50,.1); color: var(--orange); border-color: rgba(255,140,50,.2); }
+.exp-body { padding: 0 2rem 1.5rem; border-top: 1px solid var(--border); margin-top: .5rem; padding-top: 1.5rem; }
+.exp-body p { color: var(--text-muted); font-size: .95rem; line-height: 1.8; margin-bottom: .75rem; }
+.materials-list { list-style: none; display: flex; flex-direction: column; gap: .4rem; }
+.materials-list li { font-size: .9rem; color: var(--text-muted); display: flex; align-items: center; gap: .5rem; }
+.materials-list li::before { content: '✓'; color: var(--purple); font-size: .8rem; }
+.steps-list { list-style: none; counter-reset: steps; display: flex; flex-direction: column; gap: .8rem; margin-top: .75rem; }
+.steps-list li { counter-increment: steps; display: flex; gap: .75rem; align-items: flex-start; color: var(--text-muted); font-size: .9rem; line-height: 1.6; }
+.steps-list li::before { content: counter(steps); background: var(--purple); color: var(--bg); width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 700; flex-shrink: 0; margin-top: .1rem; }
+.science-explain { background: rgba(168,85,247,.07); border: 1px solid rgba(168,85,247,.2); border-radius: .65em; padding: 1rem 1.2rem; margin-top: 1rem; }
+.science-explain strong { color: var(--purple); display: block; margin-bottom: .4rem; font-size: .85rem; }
+.science-explain p { font-size: .875rem; color: var(--text-muted); margin: 0; }
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo">Science<span>Nova</span></a>
+    <ul class="nav-links">
+      <li><a href="physics.html">Physics</a></li>
+      <li><a href="chemistry.html">Chemistry</a></li>
+      <li><a href="biology.html">Biology</a></li>
+      <li><a href="earth-science.html">Earth Science</a></li>
+      <li><a href="experiments.html">Experiments</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+  </div>
+</nav>
+
+<!-- AD: Top Leaderboard -->
+<div class="container">
+  <div style="text-align:center;margin:2rem 0;overflow:hidden;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-3123300227513455"
+         data-ad-slot="auto"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+</div>
+
+<div class="page-header"><div class="scan-line"></div>
+  <div class="container">
+    <span class="tag" style="color:var(--purple)">🔬 Experiments</span>
+    <h1>Hands-On Science <span class="topic-accent">At Home</span></h1>
+    <p>Learn by doing! These experiments use everyday materials to demonstrate real scientific principles. Safe, simple, and seriously cool.</p>
+  </div>
+</div>
+
+
+<!-- Formula Ticker -->
+<div class="container" style="margin-bottom:1rem">
+  <div class="formula-ticker" id="formula-ticker">
+    <span class="ticker-inner">E = mc²  ·  F = ma  ·  PV = nRT  ·  E = hf  ·  a² + b² = c²  ·  ΔG = ΔH - TΔS  ·  pH = -log[H⁺]  ·  v = fλ  ·  KE = ½mv²  ·  F = Gm₁m₂/r²  ·  DNA → RNA → Protein  ·  6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂  ·  E = mc²  ·  F = ma  ·  PV = nRT  ·  E = hf  ·  a² + b² = c²  ·  ΔG = ΔH - TΔS  ·  pH = -log[H⁺]  ·  v = fλ  ·  KE = ½mv²  ·  F = Gm₁m₂/r²  ·  DNA → RNA → Protein  ·  6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂  ·</span>
+  </div>
+</div>
+
+<div class="container">
+  <div class="content-layout">
+    <main class="content-main">
+
+      <!-- Experiment 1 -->
+      <div class="exp-card fade-in">
+        <div class="exp-header">
+          <div class="exp-icon">🌋</div>
+          <div class="exp-meta">
+            <h3>Baking Soda Volcano</h3>
+            <p style="color:var(--text-muted);font-size:.875rem">Classic acid-base reaction creates a spectacular eruption</p>
+            <div class="exp-tags">
+              <span class="exp-tag easy">Easy</span>
+              <span class="exp-tag">Chemistry</span>
+              <span class="exp-tag">10 mins</span>
+            </div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <p><strong>You'll need:</strong></p>
+          <ul class="materials-list" style="margin-bottom:1rem">
+            <li>1 cup baking soda (sodium bicarbonate)</li>
+            <li>1 cup white vinegar (acetic acid)</li>
+            <li>A few drops of red food coloring</li>
+            <li>A small container or plastic bottle</li>
+            <li>A tray to catch the overflow</li>
+          </ul>
+          <p><strong>Steps:</strong></p>
+          <ol class="steps-list">
+            <li>Place your container on the tray to contain the mess.</li>
+            <li>Pour baking soda into the container.</li>
+            <li>Add a few drops of red food coloring for the lava effect.</li>
+            <li>Slowly pour in the vinegar and watch the eruption!</li>
+            <li>Observe the bubbling, foaming reaction.</li>
+          </ol>
+          <div class="science-explain">
+            <strong>🧪 The Science:</strong>
+            <p>Baking soda (NaHCO₃) is a base and vinegar is an acid. When combined, they react: NaHCO₃ + CH₃COOH → CO₂ + H₂O + NaC₂H₃O₂. The CO₂ gas you see is what makes the fizzing "lava"!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experiment 2 -->
+      <div class="exp-card fade-in">
+        <div class="exp-header">
+          <div class="exp-icon">🌈</div>
+          <div class="exp-meta">
+            <h3>Walking Water Rainbow</h3>
+            <p style="color:var(--text-muted);font-size:.875rem">Watch colors mix through capillary action</p>
+            <div class="exp-tags">
+              <span class="exp-tag easy">Easy</span>
+              <span class="exp-tag">Biology</span>
+              <span class="exp-tag">20 mins</span>
+            </div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <p><strong>You'll need:</strong></p>
+          <ul class="materials-list" style="margin-bottom:1rem">
+            <li>7 clear glasses or cups</li>
+            <li>Paper towels</li>
+            <li>Red, yellow, and blue food coloring</li>
+            <li>Water</li>
+          </ul>
+          <ol class="steps-list">
+            <li>Set up 7 glasses in a row. Fill glasses 1, 3, 5, and 7 with water.</li>
+            <li>Add red dye to glasses 1 & 7, yellow to glass 3, blue to glass 5.</li>
+            <li>Fold paper towels into strips and connect the glasses (wet ends in adjacent glasses).</li>
+            <li>Wait 30–60 minutes and watch the colors "walk" and mix into green, orange, and purple!</li>
+          </ol>
+          <div class="science-explain">
+            <strong>🌊 The Science:</strong>
+            <p>Capillary action allows water to travel upward through tiny spaces in the paper towel fibers, against gravity. This same process is how plants transport water from roots to leaves!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- AD: In-content -->
+      <div style="text-align:center;margin:2.5rem 0;overflow:hidden;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-3123300227513455"
+         data-ad-slot="auto"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+      <!-- Experiment 3 -->
+      <div class="exp-card fade-in">
+        <div class="exp-header">
+          <div class="exp-icon">🥚</div>
+          <div class="exp-meta">
+            <h3>Egg in a Bottle</h3>
+            <p style="color:var(--text-muted);font-size:.875rem">Atmospheric pressure pushes an egg through a narrow neck</p>
+            <div class="exp-tags">
+              <span class="exp-tag medium">Medium</span>
+              <span class="exp-tag">Physics</span>
+              <span class="exp-tag">15 mins</span>
+            </div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <p><strong>You'll need:</strong></p>
+          <ul class="materials-list" style="margin-bottom:1rem">
+            <li>A hard-boiled egg (peeled)</li>
+            <li>A glass bottle with a neck slightly smaller than the egg</li>
+            <li>3 matches or a small piece of burning paper</li>
+            <li>Adult supervision required!</li>
+          </ul>
+          <ol class="steps-list">
+            <li>Light 3 matches and drop them into the bottle.</li>
+            <li>Quickly place the egg on top of the bottle's mouth, narrow end down.</li>
+            <li>Watch the egg slowly get sucked into the bottle as the flame dies out!</li>
+          </ol>
+          <div class="science-explain">
+            <strong>💨 The Science:</strong>
+            <p>The burning matches heat the air inside, expanding it. When the flame dies, air cools and contracts, creating lower pressure inside than outside. The higher atmospheric pressure outside pushes the egg inward!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experiment 4 -->
+      <div class="exp-card fade-in">
+        <div class="exp-header">
+          <div class="exp-icon">🧲</div>
+          <div class="exp-meta">
+            <h3>Homemade Electromagnet</h3>
+            <p style="color:var(--text-muted);font-size:.875rem">Create a magnet using electricity and a nail</p>
+            <div class="exp-tags">
+              <span class="exp-tag medium">Medium</span>
+              <span class="exp-tag">Physics</span>
+              <span class="exp-tag">20 mins</span>
+            </div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <ul class="materials-list" style="margin-bottom:1rem">
+            <li>A large iron nail (~10cm)</li>
+            <li>About 1 meter of insulated copper wire</li>
+            <li>A D-cell battery</li>
+            <li>Small metal objects (paper clips, pins)</li>
+          </ul>
+          <ol class="steps-list">
+            <li>Leave about 20cm of wire free, then wrap the rest tightly around the nail in a coil (same direction each time).</li>
+            <li>Connect the free wire ends to each terminal of the battery.</li>
+            <li>Hold the nail near paper clips — it will attract them!</li>
+            <li>Disconnect the battery. The magnetism disappears instantly.</li>
+          </ol>
+          <div class="science-explain">
+            <strong>⚡ The Science:</strong>
+            <p>Moving electric current creates a magnetic field (discovered by Hans Christian Ørsted in 1820). Coiling the wire multiplies this effect. Iron is ferromagnetic, so the nail temporarily aligns its own magnetic domains with the field.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experiment 5 -->
+      <div class="exp-card fade-in">
+        <div class="exp-header">
+          <div class="exp-icon">🌿</div>
+          <div class="exp-meta">
+            <h3>Chromatography Leaf Art</h3>
+            <p style="color:var(--text-muted);font-size:.875rem">Separate plant pigments to reveal hidden colors</p>
+            <div class="exp-tags">
+              <span class="exp-tag easy">Easy</span>
+              <span class="exp-tag">Biology</span>
+              <span class="exp-tag">Chemistry</span>
+            </div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <ul class="materials-list" style="margin-bottom:1rem">
+            <li>Green leaves (spinach works great)</li>
+            <li>Rubbing alcohol or nail polish remover</li>
+            <li>Coffee filter strips</li>
+            <li>A glass jar</li>
+          </ul>
+          <ol class="steps-list">
+            <li>Tear leaves into tiny pieces and place in the jar with a bit of rubbing alcohol.</li>
+            <li>Let sit for 30 minutes, crushing leaves occasionally.</li>
+            <li>Hang a coffee filter strip so it just touches the liquid.</li>
+            <li>Watch as different pigments travel up the strip at different rates — you'll see green, yellow, and sometimes orange bands!</li>
+          </ol>
+          <div class="science-explain">
+            <strong>🌈 The Science:</strong>
+            <p>Different pigment molecules (chlorophyll a, chlorophyll b, carotenoids) have different molecular sizes and polarities, so they travel different distances up the filter. This technique is used in real chemistry labs!</p>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="sidebar-sticky">
+        <div style="text-align:center;margin:1rem 0;overflow:hidden;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-3123300227513455"
+         data-ad-slot="auto"
+         data-ad-format="rectangle"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+        <div class="sidebar-widget">
+          <h4>More Experiments</h4>
+          <ul class="sidebar-links">
+            <li><a href="#">Density Rainbow Tower</a></li>
+            <li><a href="#">Oobleck (Non-Newtonian Fluid)</a></li>
+            <li><a href="#">Homemade Lava Lamp</a></li>
+            <li><a href="#">Grow Crystals from Salt</a></li>
+            <li><a href="#">Make a Simple Motor</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-widget">
+          <h4>🧪 Safety Tips</h4>
+          <ul class="concept-list">
+            <li>Always wear safety goggles for chemical experiments</li>
+            <li>Get adult supervision for heat or electricity</li>
+            <li>Never mix unknown chemicals</li>
+          </ul>
+        </div>
+        <div style="text-align:center;margin:1rem 0;overflow:hidden;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-3123300227513455"
+         data-ad-slot="auto"
+         data-ad-format="rectangle"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+        <!-- Animated Science Fact Rotator -->
+        <div class="sidebar-widget" style="border-color:rgba(0,212,180,.2);position:relative;overflow:hidden">
+          <div class="scan-line" style="opacity:.2"></div>
+          <h4>🌀 Rotating Science Facts</h4>
+          <p id="rotating-fact" style="color:var(--text-muted);font-size:.875rem;line-height:1.7;min-height:80px;transition:opacity .5s">Loading...</p>
+          <div style="margin-top:.75rem;display:flex;gap:.4rem">
+            <div id="fact-dots" style="display:flex;gap:.3rem;align-items:center"></div>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="logo" style="margin-bottom:1rem">Science<span>Nova</span></div><p style="color:var(--text-muted);font-size:.9rem;max-width:260px;line-height:1.7">Free science education for curious minds everywhere.</p></div>
+      <div><h4>Topics</h4><ul><li><a href="physics.html">Physics</a></li><li><a href="chemistry.html">Chemistry</a></li><li><a href="biology.html">Biology</a></li><li><a href="earth-science.html">Earth Science</a></li></ul></div>
+      <div><h4>Learn</h4><ul><li><a href="experiments.html">Experiments</a></li><li><a href="#">Quizzes</a></li><li><a href="#">Glossary</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">© 2025 ScienceNova. Educational content for all.</div>
+  </div>
+</footer>
+<script src="shared.js"></script>
+</body>
+</html>
